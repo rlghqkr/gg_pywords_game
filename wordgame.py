@@ -18,7 +18,7 @@ def wordLoad():
 # 워드게임 실행 함수
 def gameRun(words):
 
-    count = 0                        
+    count = 0             #맞춘 횟수 저장           
     quiz = random.sample(words, 5)   
 
                  
