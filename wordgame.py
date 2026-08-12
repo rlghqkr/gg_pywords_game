@@ -19,12 +19,12 @@ def wordLoad():
 def gameRun(words):
 
     count = 0                        
-    quiz = random.sample(words, 40)   
+    quiz = random.sample(words, 5)   
 
                  
-    for i in range(40):
+    for i in range(5):
         target = quiz[i]
-        print(f'\n[{i + 1}/40] 다음 단어를 입력하세요: {target}')
+        print(f'\n[{i + 1}/5] 다음 단어를 입력하세요: {target}')
         answer = input('입력 > ').strip()
 
         if answer == target:         
@@ -44,7 +44,7 @@ def gameRun(words):
 def scorePrint(count):
     
     print('\n===== 게임 결과 =====')
-    print(f'맞춘 개수: {count} / 40')
+    print(f'맞춘 개수: {count} / 5')
     
 
     if count >= 3:                   
